@@ -3,39 +3,39 @@
   "cards": [
     {
       "name": "Gateway Station",
-      "summary": "A blue start world with a Novelty windfall slot and a once-per-phase Consume power: spend any 2 goods for 1 VP and 3 cards. It does nothing until you have two goods, so it is the slowest of the six promo start worlds.",
+      "summary": "A blue start world with a Novelty windfall good and a once-per-phase Consume power that turns any 2 goods into 1 VP and 3 cards. It is slow until you have a second goods source, and players rate it the weakest promo start world.",
       "strategies": [
         "start-world",
         "produce-consume",
         "novelty"
       ],
       "how_to_play": [
-        "It starts the game with a Novelty good on it (every windfall world gets one when placed), so your first Consume or Trade can use it right away.",
-        "Keep it only when the other start world is weak and your hand has goods to feed it: a cheap production world or a power that refills windfall worlds. Without those, keep the other one.",
-        "Opening: settle or develop toward a second goods source on turns 1-2. Gateway Station gives you nothing until you have 2 goods in one Consume phase.",
-        "Once it runs, a Produce + Consume pair returns 3 cards and 1 VP, which pays for big worlds and 6-cost developments. Call Consume when an opponent calls Produce so you don't spend both roles yourself.",
-        "The power uses goods of any kind, so it pairs well with a mixed tableau. It still fires once per phase, so add another consume power to use any extra goods."
+        "It starts with a Novelty good on it, so you need only one more good before its Consume power fires.",
+        "Keep it only when the other start world is weak and your hand has a cheap production world or a windfall-refill power to feed it.",
+        "The opening experienced players name is Spice World: its +2 Novelty trade bonus sells the starting good for 4 cards while you build toward the 2-good consume.",
+        "Once it runs, each Produce and Consume cycle returns 3 cards and 1 VP, enough to fund big worlds and 6-cost developments. Call Consume when an opponent calls Produce so you don't spend both roles.",
+        "It takes goods of any kind but fires once per phase, so add another consume power for goods past the first two."
       ],
       "combos": [
         {
+          "card": "Spice World",
+          "why": "Cheap Novelty producer whose +2 Novelty trade bonus turns this world's good into 4 cards; the pairing players single out."
+        },
+        {
           "card": "Expanding Colony",
-          "why": "Puts a good on a Novelty windfall world (this one) each Produce and adds its own consume power."
+          "why": "Puts a good on a Novelty windfall world (this one) each Produce and adds its own any-good consume power."
         },
         {
           "card": "Galactic Engineers",
-          "why": "Its Produce power refills any windfall world, including this one."
+          "why": "Its Produce power refills any windfall world, including this one, and it adds +1 to trades."
         },
         {
           "card": "Free Trade Association",
           "why": "Refills Novelty windfall worlds like this one each Produce and scores Novelty worlds."
         },
         {
-          "card": "Spice World",
-          "why": "A cheap Novelty producer whose Trade bonus lets you sell a Novelty good for extra cards when that beats consuming."
-        },
-        {
           "card": "Consumer Markets",
-          "why": "Uses any extra Novelty goods for VP and draws cards for Novelty production."
+          "why": "Uses extra Novelty goods for VP and draws cards for Novelty production."
         }
       ],
       "synergies": [
@@ -45,13 +45,16 @@
       ],
       "skip_when": [
         "Your hand has no cheap production world or windfall-refill power: it will sit idle for several turns.",
-        "The other start world fits your hand at all. Most players rate this the weakest promo start world.",
+        "The other start world fits your hand at all; a veteran rater puts this one last among the promo starts.",
         "Your hand points to military or a fast Develop rush, where a slow produce/consume engine is a poor fit."
       ],
       "setup_notes": [
-        "It is a windfall world with no Produce power. It only gets a good from a card that refills windfall worlds (or any other effect that places goods).",
-        "With goals on, a strong Gateway engine helps the produce/consume goals that reward many goods or many production worlds.",
-        "Takeovers off: no effect; the card has no military role."
+        "It has no Produce power of its own. New goods only arrive from cards that refill windfall worlds.",
+        "Goals on: as a Novelty windfall world it counts toward System Diversity and Largest Industry, and a world holding a good counts toward Galactic Riches."
+      ],
+      "opinions": [
+        "A veteran BGA player (2020, RvI + Gathering Storm arena) rates it 3/10, the weakest promo start: early two-good consumes are slow, and it is good mainly next to Spice World.",
+        "A French forum strategist (Tric Trac, 2022) thinks its 2 goods for 1 VP and 3 cards makes Consume/Produce cycles pay even early."
       ],
       "sources": [
         {
@@ -61,6 +64,10 @@
         {
           "title": "Board Game Arena RftG game help (New Worlds promo start worlds list)",
           "url": "https://en.doc.boardgamearena.com/Gamehelpraceforthegalaxy"
+        },
+        {
+          "title": "Tric Trac forum (French): Faut-il consommer avec modération ? (2022)",
+          "url": "https://forum.trictrac.net/t/race-for-the-galaxy-reflexion-strategique-faut-il-consommer-avec-moderation/189413"
         }
       ]
     },
@@ -111,9 +118,12 @@
         "The blue start world is a strong engine world for your hand (for example Industrial Robots with a Develop-heavy hand)."
       ],
       "setup_notes": [
-        "Goals on: the +1 Military plus military worlds counts toward the military goal, and it counts as a production world.",
-        "Takeovers off: no change. Its value is the Military and Rare production, not takeovers."
+        "Goals on: its +1 Military counts toward Greatest Military (6 needed), and as a Rare production world it counts toward Production Leader, Largest Industry and System Diversity."
       ],
+      "opinions": [
+        "A veteran BGA player (2020, RvI + Gathering Storm arena) rates it 6/10, 'quite decent': better than Earth's Lost Colony or Damaged Alien Factory thanks to its +1 Military."
+      ],
+      "caveat": "Player discussion of this promo start world is thin (one rating); most of the advice comes from the card text.",
       "sources": [
         {
           "title": "BGA forum: are there metrics for start world win statistics (one player's start-world ratings)",
@@ -134,10 +144,11 @@
         "explore"
       ],
       "how_to_play": [
-        "Keep it when your hand has a cheap windfall world or two plus a way to use goods (a consume power or a trade bonus). Its Produce power does nothing until you own a windfall world.",
-        "Opening: Settle a windfall world first. You get a card back for settling, and the world's free good can be traded or consumed right away. After that, discard a weak card each Produce to refill it.",
-        "Settle-heavy plans gain the most. Each world you place draws a card, which offsets the cost of the next one.",
-        "Your hand pays for the refill, so use it on cards you would not play, and skip it when your hand is short."
+        "Keep it when your opening hand has a cheap windfall world plus a way to use goods (a consume power or a trade bonus). Its Produce power does nothing until you own a windfall world.",
+        "Opening: settle a windfall world first. You draw a card for placing it, and its free good can be traded or consumed right away.",
+        "After that, discard a weak card each Produce to refill it. Players call producing on a windfall every Produce phase huge.",
+        "Keep a spare card in hand for every Produce phase: the refill needs a discard, or nothing is produced.",
+        "Settle-heavy plans gain the most, since each world you place draws a card toward the next one."
       ],
       "combos": [
         {
@@ -159,6 +170,10 @@
         {
           "card": "Asteroid Belt",
           "why": "A cheap Rare windfall world that is easy to place early and refill."
+        },
+        {
+          "card": "Terraforming Robots",
+          "why": "Another Terraforming card and post-settle draw; with this world it makes settling nearly card-neutral."
         }
       ],
       "synergies": [
@@ -171,8 +186,12 @@
         "The other start world clearly fits your hand, for example a red military start with several cheap military worlds."
       ],
       "setup_notes": [
-        "Carries the Terraforming keyword, so it scores on Terraforming Guild and Prospecting Guild.",
-        "Takeovers off: no effect; the card has no military or takeover role."
+        "Carries the Terraforming keyword, so it scores on Terraforming Guild (2 VP) and Prospecting Guild (1 VP).",
+        "The refill works on windfall worlds of any kind, Alien ones included."
+      ],
+      "opinions": [
+        "A veteran BGA player (2020) rates it 8/10: very good if you start with a windfall world in hand.",
+        "A BGA veteran (2022) calls it, with Galactic Trade Emissaries, a more consistent start than the develop start worlds, though less explosive."
       ],
       "sources": [
         {
@@ -182,21 +201,30 @@
         {
           "title": "Board Game Arena RftG game help (New Worlds promo start worlds list)",
           "url": "https://en.doc.boardgamearena.com/Gamehelpraceforthegalaxy"
+        },
+        {
+          "title": "BGA forum: can we ban the development start worlds (2022)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=26245"
+        },
+        {
+          "title": "BGA forum: Terraforming Colonists can't produce on Deserted Alien Outpost (2020)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=18716"
         }
       ]
     },
     {
       "name": "Galactic Trade Emissaries",
-      "summary": "A red, non-military start world that lets you pay for non-Alien military worlds at 1 less instead of conquering them, and draws a card in every Consume phase. Flexible and card-rich; often rated the best of the six.",
+      "summary": "A red, non-military start world that lets you pay for non-Alien military worlds at 1 less instead of conquering them, and draws a card in every Consume phase. Flexible and card-rich; veterans rate it the best of the six promos.",
       "strategies": [
         "start-world",
         "military",
         "explore"
       ],
       "how_to_play": [
-        "Keep it in most hands. It is strong with costly military worlds that you can't conquer early, since you can pay for them instead.",
+        "Keep it in most hands. It reaches expensive military worlds early, since you can pay for them instead of building Military.",
         "Opening: look for a military world worth paying for (high VP or a good power) and settle it on turns 1-3 at a discount. With 0 starting Military, paying is often your only way to get them early.",
-        "It also draws a card whenever anyone calls Consume, which adds up over the game. It's another reason to keep a goods engine running.",
+        "It draws a card whenever anyone calls Consume, a free leech that adds up over the game and stays useful mid-game.",
+        "Its discount doesn't stack with Rebel Alliance's (the bigger one applies), but Rebel Pact's -2 adds on top of either.",
         "If you add Military later, you can choose to conquer or pay for each military world."
       ],
       "combos": [
@@ -219,6 +247,10 @@
         {
           "card": "Rebel Alliance",
           "why": "Has its own bigger discount for paying for Rebel military worlds, and scores Rebel cards at game end."
+        },
+        {
+          "card": "Rebel Pact",
+          "why": "Its -2 for paying for military worlds stacks with this card's -1, so a 5-defense world costs 2 cards."
         }
       ],
       "synergies": [
@@ -232,7 +264,12 @@
       ],
       "setup_notes": [
         "The pay-for-military power does not work on Alien military worlds.",
-        "Takeovers off: no change; it has no takeover powers, and it isn't a military world."
+        "It is a red start world but not a military world, and it gives no Military."
+      ],
+      "opinions": [
+        "A veteran BGA player (2020) rates it 9.5/10, the top promo start, on par with or better than Star Nomad Raiders.",
+        "A BGA veteran (2021) calls it a very common pick: flexible, useful mid-game, and able to give a big early lead.",
+        "Another (2022) finds it more consistent than the develop start worlds, though those can be more explosive with the right cards."
       ],
       "sources": [
         {
@@ -246,6 +283,18 @@
         {
           "title": "BGG Store: New Worlds promo (six start worlds, dealt with the RvI start-world rule)",
           "url": "https://boardgamegeekstore.com/products/race-for-the-galaxy-new-worlds-promo"
+        },
+        {
+          "title": "BGA forum: can we ban the development start worlds (2022)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=26245"
+        },
+        {
+          "title": "BGA forum: Why are New Worlds disabled for current arena? (2021)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=22818"
+        },
+        {
+          "title": "BGA forum: Military settlement cost: bug or misinterpretation (2024)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=37133"
         }
       ]
     },
@@ -260,8 +309,9 @@
       "how_to_play": [
         "Keep it when your hand has cheap developments and a 6-cost development to aim for. Every development you play draws a card, so a Develop rush snowballs.",
         "Opening: develop on turns 1-2 with cheap developments (cost reducers and draw powers first), then build toward a 6-cost development.",
-        "The Produce draw comes whenever anyone calls Produce, so you gain cards even without a goods engine. Watch for opponents calling Produce.",
-        "It plays like Galactic Developers: a slow but steady snowball, not a fast start."
+        "With Public Works also out, a cheap development can be card-neutral or even card-positive.",
+        "The Produce draw comes whenever anyone calls Produce, so you gain cards even without a goods engine.",
+        "Players describe it as a slightly slower Galactic Developers, or a weaker Public Works that also draws in Produce: a steady snowball rather than a fast start."
       ],
       "combos": [
         {
@@ -269,12 +319,12 @@
           "why": "Cheap Develop discount; playing it also draws a card here."
         },
         {
-          "card": "Public Works",
-          "why": "Stacks a second draw after each development."
+          "card": "Interstellar Bank",
+          "why": "Another Develop-phase draw. A posted opening of this start with Investment Credits and Interstellar Bank called Develop every round and won."
         },
         {
-          "card": "Interstellar Bank",
-          "why": "Another Develop-phase draw that keeps your hand full for 6-cost developments."
+          "card": "Public Works",
+          "why": "Stacks a second draw after each development, making cheap developments card-neutral or better."
         },
         {
           "card": "Galactic Federation",
@@ -295,7 +345,12 @@
         "The red option is Galactic Trade Emissaries or Star Nomad Raiders with a hand that suits it."
       ],
       "setup_notes": [
-        "Takeovers off: no effect; the card has no military role."
+        "Goals on: a Develop rush from here aims at Greatest Infrastructure (most developments, 4+) and Galactic Status."
+      ],
+      "opinions": [
+        "A veteran BGA player (2020) rates it 9/10, a slightly slower Galactic Developers; a 2024 reply would pick it over Galactic Developers.",
+        "A long-time BGA player (2022) calls it one of the best start worlds in any set.",
+        "A strong veteran put one posted opening (this start with Investment Credits and Interstellar Bank) at about 95% to win."
       ],
       "sources": [
         {
@@ -305,6 +360,22 @@
         {
           "title": "Board Game Arena RftG game help (New Worlds promo start worlds list)",
           "url": "https://en.doc.boardgamearena.com/Gamehelpraceforthegalaxy"
+        },
+        {
+          "title": "BGA forum: Anyone else annoyed by Improved Logistics? (2020-2021)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=17086"
+        },
+        {
+          "title": "BGA forum: can we ban the development start worlds (2022)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=26245"
+        },
+        {
+          "title": "BGA forum: Is this a good start? (2022)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=27791"
+        },
+        {
+          "title": "Tric Trac forum (French): To play or not to play a card? (2021)",
+          "url": "https://forum.trictrac.net/t/race-for-the-galaxy-reflexion-strategique-to-play-or-not-to-play-a-card/186958?page=1"
         }
       ]
     },
@@ -354,9 +425,12 @@
         "Galactic Trade Emissaries is the other option and your hand has expensive military worlds to pay for."
       ],
       "setup_notes": [
-        "Goals on: the +1 Military counts toward the military goal.",
-        "Takeovers off: no change; it has no takeover powers."
+        "Goals on: the +1 Military counts toward Greatest Military."
       ],
+      "opinions": [
+        "A veteran BGA player (2020, RvI + Gathering Storm arena) rates it 9/10 for its crucial early income and almost always takes it when offered."
+      ],
+      "caveat": "Player discussion of this promo start world is thin (one rating); most of the advice comes from the card text.",
       "sources": [
         {
           "title": "BGA forum: are there metrics for start world win statistics (one player's start-world ratings)",

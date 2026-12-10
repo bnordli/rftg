@@ -249,6 +249,30 @@ bad entry.
   public descriptions we could find (BGA start-world list, BGA forum
   comments); no source with full card text was reachable.
 
+## Second pass: more sources and online statistics
+
+- **Online statistics.** `data/coach/stats-rvi.json` holds per-card win
+  rates and partner cards from 66,151 Rebel vs Imperium games on Keldon's
+  and the Flex servers (2009–2012), from the game records published with
+  RFTGStats (Apache-2.0). `tools/coach/card_stats.py` regenerates it; the
+  script's docstring defines every number. The modal shows them in their
+  own section with their limits (mostly two-player; takeovers unknown;
+  late-game cards look stronger because winners play more cards).
+- **Source crawl.** Six agents (`docs/coach/source-research-prompt.md`)
+  read pages in full: the BGA forum's whole RftG section, strategy blogs
+  (Linnaeus, Tao of Gaming with Tom Lehmann's comments, Steelowl, a French
+  blog), Steam discussions including the Temple Gates developer, rulebooks,
+  BGA wiki pages in other languages, and French and Spanish forums. 784
+  findings; reddit.com and boardgamegeek.com refuse automated access and
+  weren't used.
+- **Merge.** Eight agents (`docs/coach/merge-prompt.md`) folded the
+  findings into the notes, checking each rule claim against `cards.txt`
+  and the engine, and fixed rule errors from the first pass (e.g. cards
+  said to score twice under one 6-cost development). A new `opinions`
+  field ("What players say") holds attributed strength judgements. A last
+  check traced every opinion and caveat to a finding and removed those
+  credited to sources nobody read.
+
 ## Left to the builder
 
 - Exact phrasing table for each power code.

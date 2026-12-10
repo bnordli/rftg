@@ -10,9 +10,10 @@
         "explore"
       ],
       "how_to_play": [
-        "Look at your opening hand first. With a cheap military world or a military development in it, Settle that world on turn one or two using the +1 Military.",
-        "The +2 explore bonus makes Explore +5 very strong. Use it to dig for an engine when your hand has no clear plan.",
-        "Don't fake a full military plan off the +1 alone. Commit only if you find Space Marines, Drop Ships or similar, or you'll fall behind a dedicated military player.",
+        "Look at your opening hand first. With a cheap military world or a military development in it, settle that world on turn one or two using the +1 Military.",
+        "The +2 explore bonus makes Explore +5 very strong, and it helps a military player dig for worlds and Military boosts.",
+        "Unlike Epsilon Eridani it has no consume power, so it never eats a good you meant to trade.",
+        "Don't fake a full military plan off the +1 alone. Commit only if you find Space Marines, Drop Ships or similar.",
         "With no strong military in hand, treat it as a card-flow start and drift into produce-consume or develop."
       ],
       "combos": [
@@ -35,6 +36,10 @@
         {
           "card": "Free Trade Association",
           "why": "One player turned this start into a novelty consume engine; extra card flow helps find the pieces."
+        },
+        {
+          "card": "Smuggling Lair",
+          "why": "A 1-defense world the +1 Military takes on turn one; its consume-for-2-cards adds card flow. Named a good opener with this start."
         }
       ],
       "synergies": [
@@ -46,7 +51,12 @@
       ],
       "setup_notes": [
         "In start-world choice games (deal 2, choose 1), it's a safe default when your hand is mixed.",
-        "With takeovers off, its Military only helps settle and never needs to defend."
+        "Goals on: online stats show it doing a little better when Research Leader (most explore powers) or Greatest Military is in play, and a little worse with Production Leader."
+      ],
+      "opinions": [
+        "A veteran BGA player (2020) rates it 6/10, a better Epsilon Eridani thanks to the extra Explore draw.",
+        "A strategy blogger (Steelowl, 2021) prefers it to Epsilon Eridani for a military opening.",
+        "A BGA player (2024, in a Brink of War discussion) counts it among weak starts that can be hopeless against a fast Galactic Developers opening."
       ],
       "sources": [
         {
@@ -60,6 +70,30 @@
         {
           "title": "Race for the Galaxy FAQ (BGG wiki)",
           "url": "https://boardgamegeek.com/wiki/page/Race_for_the_Galaxy_FAQ"
+        },
+        {
+          "title": "BGA forum: are there metrics for start world win statistics (ksasaki ratings, 2020; 2024 reply)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=18941"
+        },
+        {
+          "title": "BGA forum: Hate Prestige (2024-2026)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=39401"
+        },
+        {
+          "title": "My Play blog (Linnaeus): Strategy Update, the Current Shape of My Head (2009, comments)",
+          "url": "https://linnaeus.wordpress.com/2009/01/13/race-for-the-galaxy-strategy-updatethe-current-shape-of-my-head/"
+        },
+        {
+          "title": "Steelowl's Tabletop Workshop: The Gathering Storm strategy (2021)",
+          "url": "https://steelowlbg.wordpress.com/2021/01/28/rio-grande-games-race-for-the-galaxy-the-gathering-storm-strategy/"
+        },
+        {
+          "title": "RFTGStats (burn.im): Rebel vs Imperium statistics",
+          "url": "http://www.burn.im/rftgstats/rvi/index.html"
+        },
+        {
+          "title": "RFTGStats (burn.im): Gathering Storm statistics",
+          "url": "http://www.burn.im/rftgstats/tgs/index.html"
         }
       ]
     },
@@ -73,10 +107,10 @@
         "trade"
       ],
       "how_to_play": [
-        "Plan to use the starting good early. Trade it for cards (Genes trade well) or consume it with a Genes consume power.",
-        "With so few cards, the first Consume-Trade often gets you back to a normal hand size. It's a strong early action from this start.",
-        "Pick 3 cards that work with Genes: Genetics Lab, cheap Genes worlds or a Genes consume development.",
-        "Leans toward a Genes produce-consume plan that ends with Galactic Genome Project or Pan-Galactic League."
+        "Use the starting good fast. Unless you hold Genetics Lab, the usual first move is Consume: Trade for 4 cards, which leaves you ready for any plan.",
+        "Opponents know you want that turn-1 Trade and may call Develop or Settle instead, leaving you to call Consume yourself.",
+        "Pick your 3 cards to work with Genes: Genetics Lab, cheap Genes worlds or a Genes consume development.",
+        "Leans toward a Genes produce-consume plan that ends with Galactic Genome Project or Pan-Galactic League; without Genes cards, Explore early for options."
       ],
       "combos": [
         {
@@ -105,11 +139,17 @@
         "Powers that produce on windfall worlds, which refill this world after the first good is gone."
       ],
       "skip_when": [
-        "Forum opinion rates it one of the weaker start worlds. In start-world choice, prefer the other option unless your hand has Genes support."
+        "Players disagree on its strength (see opinions). In start-world choice, prefer the other option unless your hand has Genes support or a clear use for 4 quick cards."
       ],
       "setup_notes": [
-        "You discard the extra card before the first role selection, after you have seen your opponents' start worlds.",
-        "Goals on: the early good helps with goals tied to consuming or producing goods."
+        "As your start world you keep 3 cards instead of 4 at setup; the smaller hand applies only to the player who starts with it.",
+        "You discard down to 3 before the first role selection, after you have seen your opponents' start worlds.",
+        "Goals on: its Genes windfall counts toward System Diversity, and holding its good counts toward Galactic Riches."
+      ],
+      "opinions": [
+        "A veteran BGA player (2020) rates it 8/10, 'every bit as good as' Alpha Centauri despite the lost card.",
+        "A BGA player (2024, in a Brink of War discussion) calls it a poor start that must Explore for options and can be hopeless against Galactic Developers plus Investment Credits.",
+        "A commenter on Linnaeus's strategy blog (2009) names Genetics Lab as its best opening partner."
       ],
       "sources": [
         {
@@ -123,6 +163,30 @@
         {
           "title": "Race for the Galaxy FAQ (BGG wiki), Ancient Race timing",
           "url": "https://boardgamegeek.com/wiki/page/Race_for_the_Galaxy_FAQ"
+        },
+        {
+          "title": "Expansion and Brinkmanship (Arc 1) rulebook, 2nd edition (Rio Grande Games)",
+          "url": "https://www.riograndegames.com/wp-content/uploads/2022/05/RFTG-Arc1-2.pdf"
+        },
+        {
+          "title": "My Play blog (Linnaeus): Strategy Update, the Current Shape of My Head (2009, comments)",
+          "url": "https://linnaeus.wordpress.com/2009/01/13/race-for-the-galaxy-strategy-updatethe-current-shape-of-my-head/"
+        },
+        {
+          "title": "BGA forum: are there metrics for start world win statistics (ksasaki ratings, 2020; 2024 reply)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=18941"
+        },
+        {
+          "title": "BGA forum: Hate Prestige (2024-2026)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=39401"
+        },
+        {
+          "title": "The Tao of Gaming: Race Master Solvers #5 Results (2008, with comments)",
+          "url": "https://taogaming.wordpress.com/2008/11/15/race-master-solvers-5-results/"
+        },
+        {
+          "title": "Steelowl's Tabletop Workshop: The Gathering Storm strategy (2021)",
+          "url": "https://steelowlbg.wordpress.com/2021/01/28/rio-grande-games-race-for-the-galaxy-the-gathering-storm-strategy/"
         }
       ]
     },
@@ -137,9 +201,11 @@
         "military"
       ],
       "how_to_play": [
-        "A common opening is Produce, discarding a weak card to make the good, then Consume-Trade it for a large card return.",
+        "A common opening is Produce, discarding a weak card to make the Alien good, then Consume: Trade it for 5 cards. That nets about 4 cards a cycle while clearing junk from your hand.",
         "Players find the first trade usually comes around the end of turn 2. Plan your first turns so the Produce and Trade happen early.",
-        "It gives no Military bonus itself. To grow an Alien tableau you need Alien settle discounts and Military, and Alien Tech Institute as the 6-dev target.",
+        "Keep a spare card in hand for each Produce phase, or the world makes nothing.",
+        "Produce-phase draw powers make it shine, since you call Produce anyway.",
+        "It gives no Military itself. To grow an Alien tableau you need Alien settle discounts and Military, with Alien Tech Institute as the 6-cost target.",
         "In later rounds, only discard to produce when you will actually trade or consume that good."
       ],
       "combos": [
@@ -153,15 +219,19 @@
         },
         {
           "card": "Galactic Engineers",
-          "why": "Its trade bonus and windfall-produce power both fit an Alien trade engine."
+          "why": "+1 on every trade, and it refills a windfall world each Produce for a second good to sell."
         },
         {
           "card": "Merchant Guild",
-          "why": "Scores production worlds and draws cards when you produce."
+          "why": "Scores this Alien production world 2 VP and draws 2 cards every Produce."
         },
         {
           "card": "Alien Rosetta Stone World",
           "why": "Alien settle discount and Military help you add more Alien worlds."
+        },
+        {
+          "card": "Diversified Economy",
+          "why": "Draws a card per kind of good produced. Produce on the Factory first: if you discard a card Diversified Economy just drew, that Alien good adds no draw."
         }
       ],
       "synergies": [
@@ -174,7 +244,12 @@
       ],
       "setup_notes": [
         "You can only produce on it during a Produce phase, and you must discard a card to do it.",
-        "With takeovers off, being a military world doesn't make it vulnerable."
+        "Goals on: as a production world it counts toward Production Leader, and online stats show it doing better when that goal is out.",
+        "Players note Keldon's RftG AI particularly likes this start and favours produce/consume over military."
+      ],
+      "opinions": [
+        "A veteran BGA player (2020) rates it 4/10: slow like Earth's Lost Colony, though its good sells for more, so it still puts you behind early.",
+        "A strategy blogger (Steelowl, 2021) likes it as a red start that doesn't force military, at its best with Produce-phase draw powers."
       ],
       "sources": [
         {
@@ -188,6 +263,34 @@
         {
           "title": "Race for the Galaxy FAQ (BGG wiki), Damaged Alien Factory production",
           "url": "https://boardgamegeek.com/wiki/page/Race_for_the_Galaxy_FAQ"
+        },
+        {
+          "title": "The Gathering Storm rulebook, 1st edition (Rio Grande Games)",
+          "url": "https://www.riograndegames.com/wp-content/uploads/2013/02/RFTG-Gathering-Storm-Rules.pdf"
+        },
+        {
+          "title": "BGA forum: are there metrics for start world win statistics (ksasaki ratings, 2020; 2024 reply)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=18941"
+        },
+        {
+          "title": "BGA forum: How to produce on Damaged Alien Factory (2021)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=22133"
+        },
+        {
+          "title": "The Tao of Gaming: A moment of humility (2009, comments on Keldon's AI)",
+          "url": "https://taogaming.wordpress.com/2009/09/27/a-moment-of-humility/"
+        },
+        {
+          "title": "Steelowl's Tabletop Workshop: The Gathering Storm strategy (2021)",
+          "url": "https://steelowlbg.wordpress.com/2021/01/28/rio-grande-games-race-for-the-galaxy-the-gathering-storm-strategy/"
+        },
+        {
+          "title": "RFTGStats (burn.im): Rebel vs Imperium statistics",
+          "url": "http://www.burn.im/rftgstats/rvi/index.html"
+        },
+        {
+          "title": "RFTGStats (burn.im): Gathering Storm statistics",
+          "url": "http://www.burn.im/rftgstats/tgs/index.html"
         }
       ]
     },
@@ -201,18 +304,22 @@
       ],
       "how_to_play": [
         "Save the free settle for an expensive non-military world, such as a 5-6 cost production world or a big VP world. Don't spend it on a 1-cost world.",
-        "Settling with it on turn one can give an explosive start. Using it early also gets rid of the -1 VP.",
-        "Use it before the game ends. Otherwise you lose 1 VP and waste the card.",
-        "Under this engine it can't place Alien worlds or military worlds, so don't plan around those."
+        "Players split on timing: some explore a turn or two with its extra card to find a big world, others swap it soon for a modest world so they don't fall a Settle behind.",
+        "Its -1 VP rarely matters, since you usually discard it for a world. Use it before the game ends, or you keep the -1 VP.",
+        "It can't place Alien worlds or military worlds, so don't plan around those."
       ],
       "combos": [
         {
-          "card": "Lost Species Ark World",
-          "why": "An expensive Genes production world you can place for free."
+          "card": "Gene Designers",
+          "why": "A 6-cost Genes world worth 3 VP that you can place for free; a dream start for a Genes plan."
         },
         {
-          "card": "Gene Designers",
-          "why": "A 6-cost Genes world worth 3 VP that you can place for free."
+          "card": "Imperium Blaster Gem Consortium",
+          "why": "A 6-cost, 4 VP Rare producer you can drop for free; one forum called this opening unfair."
+        },
+        {
+          "card": "Lost Species Ark World",
+          "why": "An expensive Genes production world you can place for free."
         },
         {
           "card": "Galactic Trendsetters",
@@ -236,7 +343,13 @@
       ],
       "setup_notes": [
         "The free settle replaces paying the cost. It does not give you an extra Settle phase.",
-        "Some guides describe using it on Alien worlds, but this engine blocks that."
+        "Some guides describe using it on Alien worlds, but the card rules that out.",
+        "Goals on: online stats show it doing a bit better when Production Leader is out, which fits dropping a big producer."
+      ],
+      "opinions": [
+        "A veteran BGA player (2020) rates it 4/10 at this card set: good if you hit a juicy world, but slow.",
+        "Strategy blogger Linnaeus (2010) says drawing it as a start for a Genes plan with Gene Designers calls for a 'little happy dance'.",
+        "A strategy blogger (Steelowl, 2021) sees it as a free Colony Ship at game start."
       ],
       "sources": [
         {
@@ -250,55 +363,93 @@
         {
           "title": "RulesPal Race for the Galaxy FAQ (Doomed World/Colony Ship entries)",
           "url": "https://rulespal.com/race-for-the-galaxy/faq"
+        },
+        {
+          "title": "My Play blog (Linnaeus): Rebel versus Imperium Updates, part 2: Game Changers (2010)",
+          "url": "https://linnaeus.wordpress.com/2010/05/18/rftg-strategy-rvi2/"
+        },
+        {
+          "title": "BGA forum: are there metrics for start world win statistics (ksasaki ratings, 2020; 2024 reply)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=18941"
+        },
+        {
+          "title": "The Tao of Gaming: Race Master Solvers #5 Results (2008, with comments)",
+          "url": "https://taogaming.wordpress.com/2008/11/15/race-master-solvers-5-results/"
+        },
+        {
+          "title": "Steelowl's Tabletop Workshop: The Gathering Storm strategy (2021)",
+          "url": "https://steelowlbg.wordpress.com/2021/01/28/rio-grande-games-race-for-the-galaxy-the-gathering-storm-strategy/"
+        },
+        {
+          "title": "Tric Trac forum (French): Les cartes qui tuent, page 2 (2009)",
+          "url": "https://forum.trictrac.net/t/rftg-les-cartes-qui-tuent/66423?page=2"
+        },
+        {
+          "title": "RFTGStats (burn.im): Rebel vs Imperium statistics",
+          "url": "http://www.burn.im/rftgstats/rvi/index.html"
         }
       ]
     },
     {
       "name": "Terraforming Guild",
-      "summary": "A windfall 6-cost development: +1 card after each Settle, produces on any windfall world, and scores 2 VP per windfall world and per Terraforming card. With many windfall worlds it is very strong.",
+      "summary": "A Terraforming 6-cost development: draws a card after each world you place, puts a good on an empty windfall world each Produce, and scores 2 VP per windfall world and per Terraforming card. With a windfall-heavy tableau players call it one of the strongest cards in the game.",
       "strategies": [
         "six-cost",
         "produce-consume",
         "trade"
       ],
       "how_to_play": [
-        "Build it once you have 2-3 windfall worlds and expect more. Each windfall world then adds 2 VP plus a good each Produce.",
-        "It counts its own Terraforming flag, so it starts at 2 VP even with no other support.",
-        "Pair Settle with Trade or Consume. Settling windfalls draws cards, and producing on them feeds consume powers.",
-        "Many players call it one of the strongest 6-devs, but only with a windfall-heavy tableau."
+        "Build it once you have 2-3 windfall worlds and expect more. Experienced players find 10-14 VP from it easy.",
+        "It counts its own Terraforming keyword, so it starts at 2 VP even with no other support.",
+        "Pair Settle with Trade or Consume: settling windfalls draws cards, and the refill feeds goods to sell or consume.",
+        "Develop it in a round when someone else calls Produce to get a windfall good right away.",
+        "It lets a fast settle plan (light Military, Contact Specialist or Replicant Robots, plus cheap windfalls) actually win; players say it usually beats develop spam in Gathering Storm games.",
+        "It is best as a booster to a windfall plan you already have; military players can also use it to refill Genes or Alien windfalls for big trades."
       ],
       "combos": [
         {
           "card": "Terraforming Robots",
-          "why": "The other Terraforming card in these sets: +2 VP and another post-settle draw."
+          "why": "Another Terraforming card (2 VP here) with its own post-settle draw; together, settling windfalls nearly pays for itself."
+        },
+        {
+          "card": "Contact Specialist",
+          "why": "Lets you pay for small non-Alien military windfalls cheaply; Alien Robot Sentry is the exception."
         },
         {
           "card": "Improved Logistics",
-          "why": "Two worlds per Settle phase means more windfalls and more draws."
+          "why": "Two worlds per Settle means more windfalls and two draws. One player scored 67 VP with Robots, Guild and Logistics, 20 from the Guild."
         },
         {
-          "card": "Galactic Trendsetters",
-          "why": "Consumes any kind of good for VP, which fits a mixed set of windfall goods."
+          "card": "Galactic Engineers",
+          "why": "A second windfall refill each Produce, enough to leech on opponents' Consume, plus a trade bonus."
         },
         {
-          "card": "Rebel Sympathizers",
-          "why": "A 1-cost military windfall world that scores 2 VP more with the Guild."
+          "card": "Terraforming Colonists",
+          "why": "Promo Terraforming start world: 2 VP here, a post-settle draw and its own windfall refill."
         },
         {
-          "card": "Diversified Economy",
-          "why": "Windfalls of different kinds make it easy to consume one good of each of three kinds."
+          "card": "Alien Toy Shop",
+          "why": "Refilled each Produce it pays 2 VP a round, and scores 2 VP here; players call the pair brutal."
         }
       ],
       "synergies": [
-        "Cheap windfall worlds of every good type.",
-        "Any-good consume powers, since windfall goods are mixed."
+        "Cheap windfall worlds of every good type, military ones included.",
+        "Any-good consume powers such as Galactic Trendsetters or Diversified Economy, since windfall goods are mixed.",
+        "Space Marines for free military windfalls; Drop Ships costs too much in this role and Space Mercenaries' 0 VP hurts."
       ],
       "skip_when": [
         "Your tableau has 0-1 windfall worlds and you're focused on production worlds or developments.",
         "The game will end within a round or two and you can't place more windfalls."
       ],
       "setup_notes": [
-        "With goals on, settling many small worlds helps with world-count goals."
+        "Each card scores once, under the first line it matches.",
+        "Goals on: it counts for Galactic Status, and many small worlds help Expansion Leader and System Diversity."
+      ],
+      "opinions": [
+        "Strategy blogger Linnaeus (2009) calls it the most broken card in the game: 10-14 VP is easy, and it would see play with its windfall scoring halved.",
+        "A reviewer (iSlaytheDragon, 2014) calls it 'the first absolute bomb of a 6-dev'.",
+        "French forum players (Tric Trac, 2009) name it among the three strongest cards and very oppressive in 3-player games.",
+        "A strategy blogger (Steelowl, 2021) sees it as a booster for an existing windfall plan rather than a plan on its own."
       ],
       "sources": [
         {
@@ -312,12 +463,40 @@
         {
           "title": "BGG thread: Terraforming Guild - should refer to other TERRAFORMING card?",
           "url": "https://boardgamegeek.com/thread/1962717/terraforming-guild-should-refer-to-other-terraform"
+        },
+        {
+          "title": "My Play blog (Linnaeus): Game Changers (2009)",
+          "url": "https://linnaeus.wordpress.com/2009/03/24/rftg-strategy-game-changers/"
+        },
+        {
+          "title": "iSlaytheDragon: Shelf Wear #4, A Seasoned Look at Race for the Galaxy (2014)",
+          "url": "https://islaythedragon.com/featured/shelf-wear-4-a-seasoned-look-at-race-for-the-galaxy/"
+        },
+        {
+          "title": "BGA forum: Possible to customize or house rules in the future? (2020)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=13809"
+        },
+        {
+          "title": "The Tao of Gaming: Terraforming Guild (2008, with comments)",
+          "url": "https://taogaming.wordpress.com/2008/11/09/terraforming-guild/"
+        },
+        {
+          "title": "Steelowl's Tabletop Workshop: The Gathering Storm strategy (2021)",
+          "url": "https://steelowlbg.wordpress.com/2021/01/28/rio-grande-games-race-for-the-galaxy-the-gathering-storm-strategy/"
+        },
+        {
+          "title": "Tric Trac forum (French): Les cartes qui tuent (2009)",
+          "url": "https://forum.trictrac.net/t/rftg-les-cartes-qui-tuent/66423"
+        },
+        {
+          "title": "Tric Trac forum (French): les cartes génétiques (vertes) (2008)",
+          "url": "https://forum.trictrac.net/t/race-for-the-galaxy-les-cartes-genetiques-vertes/56989"
         }
       ]
     },
     {
       "name": "Galactic Genome Project",
-      "summary": "The second Genes 6-cost development. It scores 2 VP per Genes production or windfall world and 3 VP for Genetics Lab, and once per Consume it can turn two Genes goods into 3 VP.",
+      "summary": "A Genes 6-cost development that scores 2 VP per Genes production or windfall world and 3 VP for Genetics Lab, and once per Consume turns two Genes goods into 3 VP.",
       "strategies": [
         "six-cost",
         "genes",
@@ -325,13 +504,18 @@
       ],
       "how_to_play": [
         "Build it once you have about 2+ Genes worlds, or Genetics Lab plus one Genes world. That makes it worth 6+ VP.",
-        "Make sure two Genes goods are ready for Consume. The 3 VP per turn adds up over a long game.",
-        "It overlaps with Pan-Galactic League. A Genes tableau can score both, which makes Genes a real 6-dev path."
+        "Most Genes worlds are windfalls, so you need a refill such as Genetics Lab or Universal Symbionts to keep two Genes goods ready for Consume.",
+        "In a Consume x2 plan, pair it with consumers that pay more than 1 VP per good (Galactic Trendsetters, Tourist World); four to six production worlds are enough.",
+        "Pan-Galactic League also scores Genes worlds: this is the produce/consume version, the League the Genes-military one. A big Genes tableau can score both."
       ],
       "combos": [
         {
           "card": "Genetics Lab",
           "why": "Worth 3 VP on its own here and keeps your Genes windfalls producing."
+        },
+        {
+          "card": "Universal Symbionts",
+          "why": "A Genes windfall that refills your other Genes windfalls each Produce and consumes any good for 1 VP."
         },
         {
           "card": "Pan-Galactic League",
@@ -359,7 +543,7 @@
         "Another 6-dev already matches your tableau better."
       ],
       "setup_notes": [
-        "Forum players note it gives green worlds a second 6-cost payoff, unlike the other good colors."
+        "Goals on: it counts for Galactic Status (a 6-cost development with variable VP)."
       ],
       "sources": [
         {
@@ -369,6 +553,14 @@
         {
           "title": "BGG PBF game report (2p, BoW, goals, takeovers off) featuring GGP",
           "url": "https://boardgamegeek.com/thread/700091/bgg-vs-kesterer-rftg-pbf21-2pa-bow-goals-plus-take"
+        },
+        {
+          "title": "My Play blog (Linnaeus): Consume Strategies (2009)",
+          "url": "https://linnaeus.wordpress.com/2009/07/30/race-for-the-galaxy-strategy-%e2%80%94-consume-strategies/"
+        },
+        {
+          "title": "Steelowl's Tabletop Workshop: The Gathering Storm strategy (2021)",
+          "url": "https://steelowlbg.wordpress.com/2021/01/28/rio-grande-games-race-for-the-galaxy-the-gathering-storm-strategy/"
         }
       ]
     },
@@ -380,9 +572,11 @@
       ],
       "how_to_play": [
         "Play it early in a military plan. It's cheap and turns spare cards into extra reach when needed.",
-        "Save the discard boost for high-VP military worlds, where 1-2 cards buy several VP.",
-        "Unlike New Military Tactics, it stays in your tableau. You can use it again each Settle.",
-        "It's worth 0 VP. In a peaceful plan it can be a useful card to discard to pay for something else."
+        "Save the discard boost for high-VP military worlds, where 1-2 cards buy several VP. You may discard just one.",
+        "The extra Military lasts the whole Settle phase, up to 2 discarded cards per phase in total.",
+        "Unlike New Military Tactics, it stays in your tableau, so you can use it again each Settle.",
+        "With military worlds of different sizes in hand, developing it on turn 1 keeps you flexible: take whichever world the next Settle allows.",
+        "It's worth 0 VP. In a peaceful plan it is a fine card to discard to pay for something else."
       ],
       "combos": [
         {
@@ -395,7 +589,7 @@
         },
         {
           "card": "Improved Logistics",
-          "why": "Two conquests in one Settle; players ask how the discard boost applies to each."
+          "why": "Two conquests in one Settle; cards discarded for the first world still count for the second."
         },
         {
           "card": "Rebel Base",
@@ -412,10 +606,8 @@
       ],
       "skip_when": [
         "You are playing peacefully with no military worlds planned.",
-        "Your permanent military already beats every world in your hand."
-      ],
-      "setup_notes": [
-        "With takeovers off, its military only matters for settling."
+        "Your permanent military already beats every world in your hand.",
+        "You are building for tableau points (for example around Terraforming Guild): its 0 VP wastes a slot."
       ],
       "sources": [
         {
@@ -425,21 +617,35 @@
         {
           "title": "BGG thread: Space Mercenaries + Improved Logistics",
           "url": "https://boardgamegeek.com/thread/1087399/space-mercenaries-plus-improved-logistics"
+        },
+        {
+          "title": "The Gathering Storm rulebook, 1st edition (Rio Grande Games)",
+          "url": "https://www.riograndegames.com/wp-content/uploads/2013/02/RFTG-Gathering-Storm-Rules.pdf"
+        },
+        {
+          "title": "My Play blog (Linnaeus): Game Changers (2009)",
+          "url": "https://linnaeus.wordpress.com/2009/03/24/rftg-strategy-game-changers/"
+        },
+        {
+          "title": "The Tao of Gaming: Doomed! Race Master Solvers #5 (2008)",
+          "url": "https://taogaming.wordpress.com/2008/11/11/doomed-race-master-solvers-5/"
         }
       ]
     },
     {
       "name": "Improved Logistics",
-      "summary": "A 3-cost, 2 VP development that lets you place a second world in each Settle phase. Many strong players rate it one of the best cards in the game.",
+      "summary": "A 3-cost, 2 VP development that lets you place a second world in each Settle phase. Strong players rate it among the best cards, and many dislike it as a game-ender.",
       "strategies": [
         "military",
         "develop"
       ],
       "how_to_play": [
-        "Play it early in any plan that settles a lot, especially military, where conquering costs no cards.",
-        "You must settle one world before you place the second. Cards, goods or prestige gained from the first world can pay for the second.",
-        "The Settle-phase bonus applies only to the first world. Settle discounts and post-settle draws apply to both.",
-        "Lets you Settle less often while keeping the same number of worlds, so you have more turns for other roles."
+        "Play it in any plan that settles a lot. Military gains most (conquering costs no cards), but cheap worlds plus a settle discount work too.",
+        "The second world comes only after the first is fully placed; cards drawn from the first (such as a post-settle draw) can pay for the second.",
+        "Only the Settle role bonus is limited to the first world. Settle discounts and post-settle draws apply to both.",
+        "Mid-game setup: hold two military worlds plus two or three cheap worlds and a draw-per-settle power, then call Settle. In 2-player a doubled Settle can place up to four worlds.",
+        "It is a strong finisher: drop two big military worlds (four with a double Settle) to end the game before an opponent's engine pays off.",
+        "It lets a build plan keep pace with a strong Consume player while still taking an occasional Explore or Trade."
       ],
       "combos": [
         {
@@ -449,6 +655,10 @@
         {
           "card": "Terraforming Robots",
           "why": "Draws a card after each world, including the second one."
+        },
+        {
+          "card": "Contact Specialist",
+          "why": "Opens many cheap military worlds to pay for, feeding a double-settle blitz."
         },
         {
           "card": "Space Marines",
@@ -465,13 +675,22 @@
       ],
       "synergies": [
         "Permanent Military bonuses (conquering costs no cards).",
-        "Settle discounts and post-settle draws."
+        "Settle discounts and post-settle draws.",
+        "With takeovers off, BGA veterans call it military's main engine ('Improved Logistics or bust')."
       ],
       "skip_when": [
-        "Almost never. Discard it only in a tableau with almost no worlds, such as a pure develop rush near the end."
+        "Almost never. Discard it only in a tableau with almost no worlds, such as a pure develop rush near the end.",
+        "Stretching to a big tableau can take a round or two of setup; weigh whether that gives opponents time."
       ],
       "setup_notes": [
-        "Some groups found it too strong in 2-player; Keldon AI opponents use it well too, so watch an AI that plays it."
+        "Goals on: two worlds a Settle win world-count goals fast (Production Leader, Largest Industry, Expansion Leader). One player notes goals also slow pure tableau rushes, so it is a little weaker than without goals.",
+        "Keldon AI opponents use it well too, so watch an AI that plays it."
+      ],
+      "opinions": [
+        "Strategy blogger Linnaeus (2009) counts it as a game changer, not only for military.",
+        "BGA veterans (2020-2021) called it the strongest card of the RvI arena season with half-decent Military or a settle discount; in 2023 others placed it 'in the top 10, maybe', saying large play stats don't show it overpowered.",
+        "A reviewer (iSlaytheDragon, 2014) calls it controversial but thinks it stops being a problem once players are experienced.",
+        "French forum players (Tric Trac, 2009) call it a staple."
       ],
       "sources": [
         {
@@ -489,6 +708,46 @@
         {
           "title": "Race for the Galaxy FAQ (BGG wiki), Improved Logistics rulings",
           "url": "https://boardgamegeek.com/wiki/page/Race_for_the_Galaxy_FAQ"
+        },
+        {
+          "title": "The Gathering Storm rulebook, 1st edition (Rio Grande Games)",
+          "url": "https://www.riograndegames.com/wp-content/uploads/2013/02/RFTG-Gathering-Storm-Rules.pdf"
+        },
+        {
+          "title": "My Play blog (Linnaeus): Game Changers (2009)",
+          "url": "https://linnaeus.wordpress.com/2009/03/24/rftg-strategy-game-changers/"
+        },
+        {
+          "title": "iSlaytheDragon: Shelf Wear #4, A Seasoned Look at Race for the Galaxy (2014)",
+          "url": "https://islaythedragon.com/featured/shelf-wear-4-a-seasoned-look-at-race-for-the-galaxy/"
+        },
+        {
+          "title": "BGA forum: Good Ol' GalFed (2020-2021)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=16820"
+        },
+        {
+          "title": "BGA forum: Takeovers option is now random by default (2020)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=16478"
+        },
+        {
+          "title": "BGA forum: Anyone else annoyed by Improved Logistics? (2020-2021)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=17086"
+        },
+        {
+          "title": "BGA forum: I just need to start asking people to not play Improved Logistics (2022-2023)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=28155"
+        },
+        {
+          "title": "BGA forum: Improved Logistics should have a ban option (2023-2026)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=31050"
+        },
+        {
+          "title": "Steelowl's Tabletop Workshop: The Gathering Storm strategy (2021)",
+          "url": "https://steelowlbg.wordpress.com/2021/01/28/rio-grande-games-race-for-the-galaxy-the-gathering-storm-strategy/"
+        },
+        {
+          "title": "Tric Trac forum (French): Les cartes qui tuent, page 2 (2009)",
+          "url": "https://forum.trictrac.net/t/rftg-les-cartes-qui-tuent/66423?page=2"
         }
       ]
     },
@@ -524,6 +783,10 @@
         {
           "card": "Lost Alien Warship",
           "why": "A military Alien world that the +2 Military helps you conquer."
+        },
+        {
+          "card": "Deserted Alien Colony",
+          "why": "A 4 VP Alien windfall world that drops from 5 to 3 cost."
         }
       ],
       "synergies": [
@@ -531,6 +794,9 @@
       ],
       "skip_when": [
         "Rarely; it's cheap and worth 2 VP. Discard only if you need the card to pay for something better."
+      ],
+      "setup_notes": [
+        "Goals on: it counts as an Alien card for Overlord Discoveries (first to 3) and its explore power counts toward Research Leader."
       ],
       "caveat": "Little card-specific discussion found online. These notes come from the engine entry plus general Alien strategy.",
       "sources": [
@@ -555,7 +821,7 @@
       "how_to_play": [
         "A military player can conquer it in the mid-game for 4 VP at no card cost.",
         "It doesn't produce goods, so its consume power needs goods from other worlds.",
-        "It counts as a Rebel military world for Galactic Imperium and Rebel Alliance."
+        "It counts as a Rebel military world for Galactic Imperium, Imperium Seat and Rebel Alliance."
       ],
       "combos": [
         {
@@ -567,8 +833,16 @@
           "why": "Lets you pay for Rebel military worlds at a discount, and it scores Rebel cards."
         },
         {
+          "card": "Imperium Lords",
+          "why": "Adds 1 VP as a military world and a card every Produce."
+        },
+        {
+          "card": "Galactic Trade Emissaries",
+          "why": "Pay 3 cards for it instead of needing 4 Military."
+        },
+        {
           "card": "Space Marines",
-          "why": "Gets your Military to the needed 4."
+          "why": "+2 Military, half of the 4 you need."
         },
         {
           "card": "Comet Zone",
@@ -584,7 +858,7 @@
         "Your hand has better military targets for the same defense."
       ],
       "setup_notes": [
-        "With takeovers off, its Rebel military flag carries no takeover risk."
+        "Goals on: it counts toward Propaganda Edge (most Rebel military worlds, at least 3)."
       ],
       "caveat": "Little card-specific discussion found online. These notes come from the engine entry plus general strategy.",
       "sources": [
@@ -613,15 +887,16 @@
         "trade"
       ],
       "how_to_play": [
-        "Play it early to mid game once you have 3 military, or are close, and some way to make goods. Without goods it is just 2 VP and a small explore bonus.",
-        "Its gene trade power adds 1 card for every chromosome symbol in your tableau, and it carries one itself. With 2 or 3 Uplift worlds, trading a gene pays well, so Trade is a good pick in Consume.",
-        "In other turns, use the consume power on any spare good for 1 VP and 1 card. It does not need genes, so it fits a mixed-goods economy too.",
-        "It counts as an Uplift card toward the Uplift Knowledge goal, and its explore power counts toward Research Leader."
+        "Play it early to mid game once you have 3 Military, or are close, and some way to make goods. Without goods it is just 2 VP and a small explore bonus.",
+        "Its 3 defense makes it the hardest Uplift world to land, so plan the Military.",
+        "Trading a Genes good gives +1 card per chromosome card in your tableau (the Lab is one) on top of the base 4. With 2 or 3 Uplift worlds, Trade pays well.",
+        "In other turns, consume any spare good for 1 VP and 1 card. It does not need Genes, so it fits a mixed-goods economy too.",
+        "It counts as an Uplift card toward Uplift Knowledge, and its explore power counts toward Research Leader."
       ],
       "combos": [
         {
           "card": "Uplift Code",
-          "why": "Scores 3 VP per chromosome card, this one included, and draws cards for your chromosome symbols in Produce."
+          "why": "Scores chromosome worlds (this one included) and draws cards for them each Produce."
         },
         {
           "card": "Aquatic Uplift Race",
@@ -654,7 +929,7 @@
         "Uplift Knowledge (first to 3 Uplift cards) is a 'first' goal at the Rebel vs Imperium level, and this card counts toward it.",
         "One online-play bug report said the trade bonus once counted opponents' chromosome symbols. In this engine it counts only your own tableau."
       ],
-      "caveat": "Card-specific discussion was hard to find. These notes come mainly from the engine entry and general strategy.",
+      "caveat": "Player discussion is thin; most of this note comes from the card text and general strategy.",
       "sources": [
         {
           "title": "Board Game Arena bug report on Clandestine Uplift Lab's sell bonus",
@@ -663,6 +938,14 @@
         {
           "title": "General RftG rules and strategy reference (Board Game Arena game help)",
           "url": "https://en.doc.boardgamearena.com/Gamehelpraceforthegalaxy"
+        },
+        {
+          "title": "The Gathering Storm rulebook, 1st edition (Rio Grande Games)",
+          "url": "https://www.riograndegames.com/wp-content/uploads/2013/02/RFTG-Gathering-Storm-Rules.pdf"
+        },
+        {
+          "title": "Steelowl's Tabletop Workshop: The Gathering Storm strategy (2021)",
+          "url": "https://steelowlbg.wordpress.com/2021/01/28/rio-grande-games-race-for-the-galaxy-the-gathering-storm-strategy/"
         }
       ]
     },
@@ -676,11 +959,16 @@
       ],
       "how_to_play": [
         "Keep it when you open with a military start world or have already settled 2 or more military worlds. It becomes your main end-game goal in a military tableau.",
-        "Place it mid game, not at the very end. The Produce draw of 1 card per military world gives you the cards to keep settling worlds, and opponents who call Produce pay for your expansion.",
-        "After it lands, favor military worlds over civilian ones of the same cost. Each one is worth its own VP, plus 1 from Lords, plus a card every Produce.",
-        "It qualifies for the Galactic Status goal (first 6-cost development with variable VPs) and supports Greatest Military."
+        "Place it mid game, not at the very end. Its Produce draw lets a military player churn for big worlds and 6-cost developments without spending turns on Explore or Trade.",
+        "It turns Produce, normally a dead phase for military, into a big card haul when opponents call it, especially against a Consume player.",
+        "After it lands, favor military worlds over civilian ones of the same cost: each adds its own VP, 1 from Lords and a card every Produce.",
+        "It is especially valuable to Contact Specialist plans, which need cards more than ordinary military does."
       ],
       "combos": [
+        {
+          "card": "Galactic Imperium",
+          "why": "Lords scores it as an Imperium card (2 VP), and both pay for the same military worlds; its +4 against Rebels makes Rebel worlds the best targets."
+        },
         {
           "card": "Imperium Warlord",
           "why": "Imperium start world with +1 military and an explore draw; it adds 2 VP to Lords as an Imperium card."
@@ -694,18 +982,18 @@
           "why": "Imperium world with +1 military that counts 2 VP with Lords."
         },
         {
-          "card": "Space Marines",
-          "why": "Two military for 2 cost helps you settle the expensive military worlds Lords rewards."
+          "card": "Contact Specialist",
+          "why": "Pays for military worlds with cards, and Lords' Produce draw supplies them."
         },
         {
-          "card": "Smuggling Lair",
-          "why": "A 1-defense military world that is almost free and adds a point and a card per Produce under Lords."
+          "card": "Rebel Colony",
+          "why": "A 4 VP Rebel military world: +1 VP here and a card every Produce."
         }
       ],
       "synergies": [
-        "Cheap military worlds of any kind, including Rebel ones; with takeovers off, Rebel worlds carry no risk next to Imperium cards.",
-        "Any Imperium-flagged card, including Imperium cards valued for takeovers that still add 2 VP here.",
-        "Other military 6-cost developments only if you have a very large military tableau; usually one military 6-cost development is enough."
+        "Cheap military worlds of any kind, Rebel ones included; Smuggling Lair is nearly free.",
+        "Any Imperium card adds 2 VP.",
+        "Improved Logistics: the extra cards fund two worlds a Settle."
       ],
       "skip_when": [
         "You have 0 or 1 military worlds and your hand is mostly civilian worlds and developments.",
@@ -713,31 +1001,52 @@
         "You already have a strong 6-cost development that fits your tableau better and cards are tight."
       ],
       "setup_notes": [
-        "With takeovers off, Imperium cards cannot be targeted by Rebel takeover powers, so collecting them is safe. Imperium cards whose main power is a takeover (such as Imperium Cloaking Technology) are still worth 2 VP here.",
-        "Few Imperium cards exist up to Rebel vs Imperium, so most of the score usually comes from military worlds and the card draw."
+        "Takeovers are off, but Imperium cards that carry takeover powers (such as Imperium Seat) still score 2 VP here.",
+        "Fewer than ten different Imperium cards exist up to Rebel vs Imperium, so most of the score comes from military worlds and the draw.",
+        "Goals on: it counts for Galactic Status; online stats show it a bit weaker in goal games than without goals, though still strong."
       ],
-      "caveat": "Card-specific discussion was hard to find. These notes come mainly from the engine entry and general strategy.",
+      "opinions": [
+        "Strategy blogger Linnaeus (2009) counts it as a game changer for military card flow.",
+        "A BGA veteran (2020) recalls 'produce spam' strategies built on its draw per military world."
+      ],
       "sources": [
-        {
-          "title": "Race for the Galaxy: The Gathering Storm (BoardGameGeek)",
-          "url": "https://boardgamegeek.com/boardgame/34499/race-for-the-galaxy-the-gathering-storm"
-        },
         {
           "title": "General RftG rules and strategy reference (Board Game Arena game help)",
           "url": "https://en.doc.boardgamearena.com/Gamehelpraceforthegalaxy"
+        },
+        {
+          "title": "The Gathering Storm rulebook, 1st edition (Rio Grande Games)",
+          "url": "https://www.riograndegames.com/wp-content/uploads/2013/02/RFTG-Gathering-Storm-Rules.pdf"
+        },
+        {
+          "title": "My Play blog (Linnaeus): Game Changers (2009)",
+          "url": "https://linnaeus.wordpress.com/2009/03/24/rftg-strategy-game-changers/"
+        },
+        {
+          "title": "BGA forum: What will season 4 ruleset be (2020)",
+          "url": "https://forum.boardgamearena.com/viewtopic.php?t=17759"
+        },
+        {
+          "title": "Steelowl's Tabletop Workshop: The Gathering Storm strategy (2021)",
+          "url": "https://steelowlbg.wordpress.com/2021/01/28/rio-grande-games-race-for-the-galaxy-the-gathering-storm-strategy/"
+        },
+        {
+          "title": "RFTGStats (burn.im): Rebel vs Imperium goal vs non-goal influence",
+          "url": "http://www.burn.im/rftgstats/rvi/goals_vs_nongoals.html"
         }
       ]
     },
     {
       "name": "Smuggling Lair",
-      "summary": "A 1-defense military rare windfall world with a strong once-per-phase consume power: discard any good for 2 cards. It is a cheap early card-flow engine, and it gives military tableaus a world to fill.",
+      "summary": "A 1-defense military Rare windfall world with a strong once-per-phase consume power: any good for 2 cards. It is a cheap early card-flow engine and a world military tableaus can fill.",
       "strategies": [
         "military",
         "produce-consume",
         "rare"
       ],
       "how_to_play": [
-        "Settle it early. Almost any start world or a single military development reaches 1 defense, and the rare good that comes with it can be cashed for 2 cards on the next Consume.",
+        "Settle it early. Almost any start world or a single military development reaches 1 defense, and its Rare good can be cashed for 2 cards on the next Consume.",
+        "Players rate it a good opening card for cycling, alongside Public Works and Mining World.",
         "After that, any good from any world can go through it for 2 cards. That fuels expensive settles and developments, and it is the reverse of a consume-for-VP plan.",
         "It is the best fit when you call Consume or Trade sometimes but mostly need cards, not points.",
         "As a cheap rare world it helps with System Diversity, Galactic Riches and Largest Industry."
@@ -745,7 +1054,7 @@
       "combos": [
         {
           "card": "Mining Robots",
-          "why": "Refills rare windfall worlds such as this one every Produce, and its mining discount helps you settle rare worlds."
+          "why": "Refills Rare windfall worlds such as this one every Produce, and cheapens your non-military Rare worlds."
         },
         {
           "card": "Galactic Engineers",
@@ -762,6 +1071,10 @@
         {
           "card": "Space Marines",
           "why": "Makes this and bigger military worlds trivial to settle."
+        },
+        {
+          "card": "Separatist Colony",
+          "why": "Its +1 Military takes the Lair on turn one; named a good opener with this start."
         }
       ],
       "synergies": [
@@ -773,7 +1086,7 @@
         "It is late in a consume-for-VP game and you need VP from each good, not cards.",
         "You need a higher-VP world with the same settle action and the extra cards are no longer useful."
       ],
-      "caveat": "Card-specific discussion was hard to find. These notes come mainly from the engine entry and general strategy.",
+      "caveat": "Only brief player mentions found; most of this note comes from the card text.",
       "sources": [
         {
           "title": "Race for the Galaxy visual spoiler: The Gathering Storm card list",
@@ -782,12 +1095,20 @@
         {
           "title": "General RftG rules and strategy reference (Board Game Arena game help)",
           "url": "https://en.doc.boardgamearena.com/Gamehelpraceforthegalaxy"
+        },
+        {
+          "title": "My Play blog (Linnaeus): Stages of a Game (2009)",
+          "url": "https://linnaeus.wordpress.com/2009/03/02/rftg-strategy%e2%80%93stages/"
+        },
+        {
+          "title": "My Play blog (Linnaeus): Strategy Update, the Current Shape of My Head (2009, comments)",
+          "url": "https://linnaeus.wordpress.com/2009/01/13/race-for-the-galaxy-strategy-updatethe-current-shape-of-my-head/"
         }
       ]
     },
     {
       "name": "Volcanic World",
-      "summary": "A plain 2-cost rare production world worth 1 VP. It has no powers. It is a cheap way to start or extend a rare produce-and-consume or trade economy.",
+      "summary": "A plain 2-cost Rare production world worth 1 VP, with no powers. It is a cheap way to start or extend a Rare produce-and-consume or trade economy.",
       "strategies": [
         "produce-consume",
         "rare",
@@ -844,7 +1165,7 @@
     },
     {
       "name": "Rebel Sympathizers",
-      "summary": "A 1-defense Rebel military novelty windfall world worth 1 VP. In Produce it draws a card if it received a good that phase. It is mostly a cheap Rebel military body for Rebel and military scoring.",
+      "summary": "A 1-defense Rebel military Novelty windfall world worth 1 VP that draws a card in Produce if it received a good that phase. It is mostly a cheap Rebel military body for Rebel and military scoring.",
       "strategies": [
         "military",
         "rebel",
@@ -852,7 +1173,7 @@
       ],
       "how_to_play": [
         "Settle it early with any military bonus. It costs almost nothing and starts with a novelty good you can trade or consume.",
-        "It only produces again if you have a power that refills novelty windfall worlds. In that case you get a good plus a card every Produce.",
+        "It only produces again with a power that refills Novelty (or any) windfall worlds. Then it acts as a small card-flow world: a good plus a card every Produce.",
         "Its main value is the Rebel military flag. It counts for Rebel and military 6-cost developments and for the Propaganda Edge goal (most Rebel military worlds)."
       ],
       "combos": [
@@ -874,7 +1195,7 @@
         },
         {
           "card": "Rebel Cantina",
-          "why": "Rebel start world that pays military to settle and draws a card for each Rebel world you have in Produce."
+          "why": "Rebel start world that lets you pay for military worlds and draws a card per Rebel world each Produce."
         }
       ],
       "synergies": [
@@ -887,8 +1208,8 @@
         "It is late and you need a higher-VP world from the same settle."
       ],
       "setup_notes": [
-        "With takeovers off, Rebel worlds cannot be attacked by Imperium takeover cards, so it is safe to collect them.",
-        "Propaganda Edge is one of the 'most' goals at the Rebel vs Imperium level."
+        "Propaganda Edge (most Rebel military worlds, at least 3) is one of the 'most' goals at this level, and this world counts.",
+        "As a Novelty windfall world it also counts toward Largest Industry."
       ],
       "caveat": "Card-specific discussion was hard to find. These notes come mainly from the engine entry and general strategy.",
       "sources": [
@@ -899,6 +1220,10 @@
         {
           "title": "General RftG rules and strategy reference, Rebel and Imperium interaction (Board Game Arena game help)",
           "url": "https://en.doc.boardgamearena.com/Gamehelpraceforthegalaxy"
+        },
+        {
+          "title": "My Play blog (Linnaeus): Card Flow and Discounts (2009)",
+          "url": "https://linnaeus.wordpress.com/2009/02/25/rftg-strategy%e2%80%89%e2%80%93%e2%80%89cards/"
         }
       ]
     },
@@ -912,7 +1237,8 @@
       ],
       "how_to_play": [
         "Play it early to mid game as a cheap 2 VP world that pays you back. Trade its starting novelty for 3 cards, or keep it for a consume power.",
-        "When you or an opponent calls Consume, discard your weakest card for 1 VP. That is 2 VP with Consume x2, and it turns dead cards into points.",
+        "When you or an opponent calls Consume, discard your weakest card for 1 VP, turning dead cards into points.",
+        "Consume x2 doesn't double that VP: in this version only VP from consuming goods is doubled.",
         "Its trade power counts toward Innovation Leader. Bonus powers for novelty windfall worlds also count it."
       ],
       "combos": [
@@ -926,7 +1252,7 @@
         },
         {
           "card": "Consumer Markets",
-          "why": "Another novelty consumer, plus card draw for novelty production."
+          "why": "Another Novelty consumer for the extra goods."
         },
         {
           "card": "Trade League",
@@ -939,12 +1265,14 @@
       ],
       "synergies": [
         "Novelty windfall refill powers.",
-        "Big hands from Explore-heavy tableaus that give you spare cards to discard for VP.",
-        "Consume x2 users: the discard power doubles."
+        "Big hands from Explore-heavy tableaus that give you spare cards to discard for VP."
       ],
       "skip_when": [
         "Your hand is always short and you cannot spare a card each Consume.",
         "You are going military and need military worlds for your scoring."
+      ],
+      "opinions": [
+        "Strategy blogger Linnaeus (2009) finds its Novelty trade boost smaller than Spice World's in a Novelty consume opening."
       ],
       "caveat": "Card-specific discussion was hard to find. These notes come mainly from the engine entry and general strategy.",
       "sources": [
@@ -955,6 +1283,10 @@
         {
           "title": "General RftG rules and strategy reference, Consume phase (Board Game Arena game help)",
           "url": "https://en.doc.boardgamearena.com/Gamehelpraceforthegalaxy"
+        },
+        {
+          "title": "My Play blog (Linnaeus): Novelty Consume Strategies (2009)",
+          "url": "https://linnaeus.wordpress.com/2009/12/16/rftg-strategy-novelty-consume/"
         }
       ]
     },
@@ -966,8 +1298,9 @@
         "novelty"
       ],
       "how_to_play": [
-        "Play it mid game as the center of a produce-and-consume tableau. Each round gives about 1 card in Produce plus 1 VP and 1 card in Consume.",
+        "Play it mid game as the center of a produce-and-consume tableau. Each Produce and Consume cycle gives about 2 cards and 1 VP.",
         "It works best when you call Produce and Consume yourself or play with opponents who do. Consume x2 doubles its VP.",
+        "It fits Novelty and many-small-consumer plans best, and also helps a power-consume tableau.",
         "It counts toward Production Leader and Largest Industry, and it is a solid 3 VP even late in the game."
       ],
       "combos": [
@@ -986,6 +1319,10 @@
         {
           "card": "New Economy",
           "why": "Scores worlds with consume powers."
+        },
+        {
+          "card": "Alien Toy Shop",
+          "why": "Players pair them in power-consume play: the Shop scores 2 VP per Alien good while Studios adds cards and VP."
         }
       ],
       "synergies": [
@@ -997,7 +1334,10 @@
         "You are on a fast military or Explore/Develop rush and the 5 cost slows you down.",
         "Your hand is short and a cheaper world gets your engine going sooner."
       ],
-      "caveat": "Card-specific discussion was hard to find. These notes come mainly from the engine entry and general strategy.",
+      "opinions": [
+        "A strategy blogger (Steelowl, 2021) calls it 'just wow' for produce/consume.",
+        "Strategy blogger Linnaeus (2009) finds it useful in power consume but better in Novelty and many-small-consumer strategies."
+      ],
       "sources": [
         {
           "title": "Race for the Galaxy visual spoiler: The Gathering Storm card list",
@@ -1006,6 +1346,14 @@
         {
           "title": "Race for the Galaxy: The Gathering Storm (BoardGameGeek)",
           "url": "https://boardgamegeek.com/boardgame/34499/race-for-the-galaxy-the-gathering-storm"
+        },
+        {
+          "title": "My Play blog (Linnaeus): Power Consume Strategies (2009)",
+          "url": "https://linnaeus.wordpress.com/2009/09/09/rftg-strategy-power-consume/"
+        },
+        {
+          "title": "Steelowl's Tabletop Workshop: The Gathering Storm strategy (2021)",
+          "url": "https://steelowlbg.wordpress.com/2021/01/28/rio-grande-games-race-for-the-galaxy-the-gathering-storm-strategy/"
         }
       ]
     },
@@ -1018,17 +1366,19 @@
       ],
       "how_to_play": [
         "Count it as about 3 VP for 3 cost: 1 for the card and 2 for its good, or 5 if you cash the good on Consume x2. Hold the good for a Consume x2 turn if you can.",
+        "Early on, trading its Alien good for 5 cards often funds the next key pieces of a power-consume plan; then don't wait too long to start consuming.",
         "It gets much better with a power that refills alien windfall worlds each Produce. Then it gives 2 VP per round.",
+        "It draws no cards itself. Settle it once you have other consume capacity and some draw; it is weaker in multiplayer, where others leech and outbuild it.",
         "It counts as an Alien card for Overlord Discoveries and as a non-military alien world for System Diversity."
       ],
       "combos": [
         {
           "card": "Alien Tech Institute",
-          "why": "Scores alien windfall worlds and Alien cards, and this card is both."
+          "why": "Scores it 2 VP as an Alien windfall world and makes other Alien worlds cheaper."
         },
         {
           "card": "Alien Rosetta Stone World",
-          "why": "Refills alien windfall worlds every Produce, so the shop pays 2 VP each round."
+          "why": "Refills Alien windfall worlds every Produce, so the shop pays 2 VP each round and leeches on opponents' Consume."
         },
         {
           "card": "Galactic Engineers",
@@ -1036,7 +1386,15 @@
         },
         {
           "card": "Terraforming Guild",
-          "why": "Refills windfall worlds and scores them."
+          "why": "Refills windfall worlds and scores them; players call the pair brutal."
+        },
+        {
+          "card": "Earth's Lost Colony",
+          "why": "A notorious 2-player opening: settle the shop on turn 1 and it can drain the VP pool for about 26 VP."
+        },
+        {
+          "card": "Galactic Studios",
+          "why": "Adds cards and any-good consume VP next to the shop in a power-consume tableau."
         }
       ],
       "synergies": [
@@ -1048,9 +1406,14 @@
         "Better 3-cost worlds compete for the same settle early, when you are building an economy."
       ],
       "setup_notes": [
-        "Overlord Discoveries (first to 3 Alien cards) is a 'first' goal at the Rebel vs Imperium level, and this card counts toward it."
+        "Overlord Discoveries (first to 3 Alien cards) is a 'first' goal at the Rebel vs Imperium level, and this card counts toward it.",
+        "Goals on: online stats show it a bit weaker in goal games than without goals."
       ],
-      "caveat": "Card-specific discussion was hard to find. These notes come mainly from the engine entry and general strategy.",
+      "opinions": [
+        "Strategy blogger Linnaeus (2009) counts it as a game changer: the cheapest non-military Alien windfall, able to anchor a Produce/Consume plan almost alone.",
+        "Several French forum players (Tric Trac, 2009) named it the most abusive card in the game, ahead of Plague World.",
+        "A reviewer (iSlaytheDragon, 2014) lists it as one of The Gathering Storm's two somewhat controversial cards."
+      ],
       "sources": [
         {
           "title": "Race for the Galaxy visual spoiler: The Gathering Storm card list",
@@ -1059,6 +1422,34 @@
         {
           "title": "General RftG rules and strategy reference (Board Game Arena game help)",
           "url": "https://en.doc.boardgamearena.com/Gamehelpraceforthegalaxy"
+        },
+        {
+          "title": "The Gathering Storm rulebook, 1st edition (Rio Grande Games)",
+          "url": "https://www.riograndegames.com/wp-content/uploads/2013/02/RFTG-Gathering-Storm-Rules.pdf"
+        },
+        {
+          "title": "My Play blog (Linnaeus): Game Changers (2009)",
+          "url": "https://linnaeus.wordpress.com/2009/03/24/rftg-strategy-game-changers/"
+        },
+        {
+          "title": "My Play blog (Linnaeus): Power Consume Strategies (2009)",
+          "url": "https://linnaeus.wordpress.com/2009/09/09/rftg-strategy-power-consume/"
+        },
+        {
+          "title": "Steelowl's Tabletop Workshop: The Gathering Storm strategy (2021)",
+          "url": "https://steelowlbg.wordpress.com/2021/01/28/rio-grande-games-race-for-the-galaxy-the-gathering-storm-strategy/"
+        },
+        {
+          "title": "Tric Trac forum (French): Les cartes qui tuent (2009)",
+          "url": "https://forum.trictrac.net/t/rftg-les-cartes-qui-tuent/66423"
+        },
+        {
+          "title": "iSlaytheDragon: Shelf Wear #4, A Seasoned Look at Race for the Galaxy (2014)",
+          "url": "https://islaythedragon.com/featured/shelf-wear-4-a-seasoned-look-at-race-for-the-galaxy/"
+        },
+        {
+          "title": "RFTGStats (burn.im): Rebel vs Imperium goal vs non-goal influence",
+          "url": "http://www.burn.im/rftgstats/rvi/goals_vs_nongoals.html"
         }
       ]
     },
@@ -1071,14 +1462,14 @@
         "produce-consume"
       ],
       "how_to_play": [
-        "Settle it early to mid game once you have 3 military. It is the cheapest kind of gene production you can conquer.",
+        "Settle it early to mid game once you have 3 Military, or pay for it with a pay-for-military power.",
         "Gene goods sell well and have good consumers. Use it to feed gene consumers, or trade genes when you need cards.",
-        "It counts toward Production Leader, Greatest Military and System Diversity, and military 6-cost developments score it as a military world."
+        "It counts toward Production Leader and System Diversity, and military 6-cost developments score it as a military world. It adds no Military itself."
       ],
       "combos": [
         {
           "card": "Pan-Galactic League",
-          "why": "Scores gene production and military worlds, and draws cards for gene worlds, all of which this card covers."
+          "why": "Scores it 2 VP as a Genes production world and draws a card for it each Produce; note the League's -1 Military."
         },
         {
           "card": "Galactic Genome Project",
@@ -1095,6 +1486,10 @@
         {
           "card": "Clandestine Uplift Lab",
           "why": "Trades genes for extra cards or consumes them for VP and a card."
+        },
+        {
+          "card": "Galactic Trade Emissaries",
+          "why": "Pay 2 cards for it instead of needing 3 Military."
         }
       ],
       "synergies": [

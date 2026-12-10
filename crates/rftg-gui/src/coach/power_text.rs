@@ -816,7 +816,7 @@ pub fn describe_bonus(b: &VpBonus) -> Result<String, String> {
         VP_DEVEL_CONSUME => per("development with a Consume power"),
         VP_WORLD_CONSUME => per("world with a Consume power"),
         VP_SIX_DEVEL => per("6-cost development (including this one)"),
-        VP_DEVEL => per("other development"),
+        VP_DEVEL => per("development"),
         VP_WORLD => per("world"),
         VP_NONMILITARY_WORLD => per("non-military world"),
         VP_NONMILITARY_TRADE => per("non-military world with a Trade power"),
