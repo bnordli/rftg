@@ -1,6 +1,7 @@
 //! The egui application: new-game dialog, table view and decision panel.
 
 use std::collections::HashMap;
+use std::sync::mpsc::{Receiver, channel};
 use std::sync::{Arc, Mutex};
 use std::time::{SystemTime, UNIX_EPOCH};
 
@@ -75,6 +76,8 @@ pub struct RftgApp {
     design_cache: HashMap<String, Option<usize>>,
     /// Card shown in the coach modal (right-click on a card).
     coach_card: Option<usize>,
+    recommendation_rx: Option<Receiver<Result<String, String>>>,
+    recommendation: Option<String>,
 }
 
 fn time_seed() -> u32 {
@@ -117,6 +120,8 @@ impl RftgApp {
             replay: None,
             design_cache: HashMap::new(),
             coach_card: None,
+            recommendation_rx: None,
+            recommendation: None,
         };
         // A replay file opens the viewer; a preset setup starts a game right
         // away; otherwise ask.
@@ -154,6 +159,8 @@ impl RftgApp {
         self.game = None;
         self.log.clear();
         self.request = None;
+        self.recommendation_rx = None;
+        self.recommendation = None;
         self.sel = Selection::default();
         self.legal = None;
         self.over = false;
@@ -187,6 +194,8 @@ impl RftgApp {
                     self.sel = r.initial.clone();
                     self.legal = None;
                     self.request = Some(*r);
+                    self.recommendation_rx = None;
+                    self.recommendation = None;
                 }
                 Ok(ToUi::GameOver(g)) => {
                     self.game = Some(*g);
@@ -216,6 +225,46 @@ impl RftgApp {
     fn live_record(&self) -> Option<GameRecord> {
         let r = self.live_rec.as_ref()?.lock().ok()?;
         (r.decisions() > 0).then(|| r.record())
+    }
+
+    fn poll_recommendation(&mut self) {
+        let Some(rx) = &self.recommendation_rx else {
+            return;
+        };
+        match rx.try_recv() {
+            Ok(result) => {
+                self.recommendation = Some(match result {
+                    Ok(text) => format!("AI recommends: {text}"),
+                    Err(error) => format!("Could not get recommendation: {error}"),
+                });
+                self.recommendation_rx = None;
+            }
+            Err(std::sync::mpsc::TryRecvError::Disconnected) => {
+                self.recommendation = Some("Could not get recommendation.".into());
+                self.recommendation_rx = None;
+            }
+            Err(std::sync::mpsc::TryRecvError::Empty) => {}
+        }
+    }
+
+    fn request_recommendation(&mut self) {
+        let Some(req) = self.request.clone() else {
+            return;
+        };
+        if self.recommendation_rx.is_some() {
+            return;
+        }
+        let dirs = self.opts.net_dirs.clone();
+        let (tx, rx) = channel();
+        self.recommendation = None;
+        self.recommendation_rx = Some(rx);
+        let _ = std::thread::Builder::new()
+            .name("rftg-coach".into())
+            .stack_size(crate::control::AI_STACK)
+            .spawn(move || {
+                let result = crate::analyze::recommend(&req, &dirs).map_err(|e| format!("{e:#}"));
+                let _ = tx.send(result);
+            });
     }
 
     /// Save the live game to the autosave folder (once per game).
@@ -474,6 +523,8 @@ impl RftgApp {
 
     fn submit(&mut self) {
         let Some(r) = self.request.take() else { return };
+        self.recommendation_rx = None;
+        self.recommendation = None;
         let ans = r.answer(&self.sel);
         if let Some(h) = &self.handle
             && h.tx.send(ans).is_err()
@@ -687,6 +738,16 @@ impl RftgApp {
                     ui.label(RichText::new(&prompt).size(18.0).strong());
                     if self.request.is_some() {
                         ui.add_space(12.0);
+                        let busy = self.recommendation_rx.is_some();
+                        if ui
+                            .add_enabled(
+                                !busy,
+                                egui::Button::new(if busy { "Thinking…" } else { "Coach Me" }),
+                            )
+                            .clicked()
+                        {
+                            self.request_recommendation();
+                        }
                         let b = ui.add_enabled(
                             legal,
                             egui::Button::new(RichText::new("Done").size(16.0)),
@@ -701,6 +762,9 @@ impl RftgApp {
                         ui.spinner();
                     }
                 });
+                if let Some(text) = &self.recommendation {
+                    ui.label(RichText::new(text).color(Color32::LIGHT_BLUE));
+                }
                 self.decision_widgets(ui);
                 if done {
                     self.submit();
@@ -928,16 +992,22 @@ impl RftgApp {
                         RichText::new(text).weak()
                     };
                     let tex = self.texture(&ctx, ImageKey::Goal(i as usize), true);
-                    let resp = ui.label(rt);
-                    if let Some(id) = tex {
+                    let img = tex.map(|id| {
                         let sz = self
                             .tex_size(ImageKey::Goal(i as usize), true)
                             .unwrap_or(Vec2::new(220.0, 300.0));
-                        let scale = 220.0 / sz.x.max(1.0);
-                        resp.on_hover_ui(|ui| {
-                            ui.add(egui::Image::new((id, sz * scale)));
+                        (id, sz * (220.0 / sz.x.max(1.0)))
+                    });
+                    ui.label(rt).on_hover_ui(|ui| {
+                        ui.horizontal_top(|ui| {
+                            if let Some(img) = img {
+                                ui.add(egui::Image::new(img));
+                            }
+                            ui.vertical(|ui| {
+                                crate::goals::goal_tooltip(ui, i as usize, Some(g));
+                            });
                         });
-                    }
+                    });
                 }
             });
         }
@@ -994,15 +1064,16 @@ impl RftgApp {
                         .color(Color32::LIGHT_GREEN),
                 );
             }
-            let goals: Vec<&str> = (0..MAX_GOAL as usize)
+            let goals: Vec<usize> = (0..MAX_GOAL as usize)
                 .filter(|&i| p.goal_claimed[i] != 0)
-                .map(|i| GOAL_NAME[i])
                 .collect();
             if !goals.is_empty() {
-                ui.label(
-                    RichText::new(format!("Goals: {}", goals.join(", ")))
-                        .color(Color32::from_rgb(230, 200, 90)),
-                );
+                let gold = Color32::from_rgb(230, 200, 90);
+                ui.label(RichText::new("Goals:").color(gold));
+                for i in goals {
+                    ui.label(RichText::new(GOAL_NAME[i]).color(gold))
+                        .on_hover_ui(|ui| crate::goals::goal_tooltip(ui, i, Some(g)));
+                }
             }
         });
         let mut table: Vec<i32> = (0..g.deck_size)
@@ -1055,6 +1126,7 @@ fn card_text(ui: &mut Ui, design: usize) {
 impl eframe::App for RftgApp {
     fn update(&mut self, ctx: &egui::Context, _frame: &mut eframe::Frame) {
         self.poll();
+        self.poll_recommendation();
         self.poll_analysis();
         self.menu(ctx);
         if self.replay.is_some() {
@@ -1068,6 +1140,9 @@ impl eframe::App for RftgApp {
         self.coach_ui(ctx);
         if self.handle.is_some() && self.request.is_none() && !self.over {
             ctx.request_repaint_after(std::time::Duration::from_millis(200));
+        }
+        if self.recommendation_rx.is_some() {
+            ctx.request_repaint_after(std::time::Duration::from_millis(100));
         }
     }
 

@@ -11,6 +11,7 @@ pub mod coach;
 pub mod control;
 pub mod decision;
 pub mod describe;
+pub mod goals;
 pub mod images;
 mod labels;
 pub mod record;

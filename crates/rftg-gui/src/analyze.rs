@@ -35,6 +35,44 @@ pub struct Progress {
     pub cancel: AtomicBool,
 }
 
+/// Ask the game's AI to answer a live human decision without changing the
+/// game. Runs on the caller's worker thread (the AI needs a large stack).
+pub fn recommend(req: &DecisionRequest, net_dirs: &[PathBuf]) -> anyhow::Result<String> {
+    let mut analyst = Ai::new(rftg_ai::NetConfig {
+        dirs: net_dirs.to_vec(),
+        save_dir: None,
+    });
+    let mut g = req.game.clone();
+    analyst.factor = 0.0;
+    ai_initialize(&mut analyst, &mut g, req.who, 0.0);
+    let before = g.p[req.who as usize].choice_size as usize;
+    let mut list = req.list.clone();
+    let mut special = req.special.clone();
+    let mut nl = req.nl;
+    let mut ns = req.ns;
+    Control::make_choice(
+        &mut analyst,
+        &mut g,
+        req.who,
+        req.type_,
+        &mut list,
+        nl.as_mut(),
+        &mut special,
+        ns.as_mut(),
+        req.arg1,
+        req.arg2,
+        req.arg3,
+    );
+    let (choice, _) = parse_choice(g.logs[req.who as usize].as_slice(), before)
+        .ok_or_else(|| anyhow!("AI did not return a recommendation"))?;
+    Ok(describe_answer(
+        req,
+        choice.rv,
+        Some(&choice.list),
+        Some(&choice.special),
+    ))
+}
+
 fn round3(x: f64) -> f64 {
     (x * 1000.0).round() / 1000.0
 }
